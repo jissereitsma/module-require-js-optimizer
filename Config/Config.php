@@ -5,6 +5,7 @@ namespace MageOS\RequireJsOptimizer\Config;
 
 use Magento\Framework\App\Config\ScopeConfigInterface;
 use Magento\Framework\View\Element\Block\ArgumentInterface;
+use Magento\Store\Model\ScopeInterface;
 
 class Config implements ArgumentInterface
 {
@@ -18,6 +19,6 @@ class Config implements ArgumentInterface
 
     public function debug(): bool
     {
-        return (bool) $this->scopeConfig->isSetFlag('dev/require_js_optimizer/debug');
+        return (bool) $this->scopeConfig->isSetFlag('dev/require_js_optimizer/debug', ScopeInterface::SCOPE_STORE);
     }
 }

@@ -6,6 +6,7 @@
         "MIT"
     ],
     "require": {
+        "magento/module-store": "^101.0",
         "php": ">=8.2 <8.6"
     },
     "authors": [
